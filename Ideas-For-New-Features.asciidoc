@@ -1,0 +1,39 @@
+= Ideas For New Features
+:sectnums:
+
+This is a list of major new features for the future.
+
+== server side component
+
+The server-side component should include
+
+=== Saving SaveData on the server-side
+
+Users can save their data to a server for backups
+
+=== Saving SaveData to cloud services (Google Drive)
+
+=== Class mode
+
+An instructor assigns homework and quizzes to students and the results are available in the instructor's account.
+
+=== Learning Management System (LMS) integration
+
+Examples of LMSs include Blackboard and Google Classroom. After class mode is implemented, 
+
+. homework and quizzes can be presented via LMS
+. results can be automatically or easily imported into LMS gradebooks
+
+Since every LMS works differently, an interface layer for each will be required.
+
+=== Course downloading
+
+Users can download and add courses, which is currently only possible via app updates.
+
+=== Course catalog
+
+An instructor assigns quizzes and homework to a class.
+
+== WebGL animated slides
+
+== Replacing GSAP drag-and-drop with plain HTML, CSS, and Javascript
