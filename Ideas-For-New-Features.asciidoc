@@ -35,5 +35,3 @@ Users can download and add courses, which is currently only possible via app upd
 A gallery of available courses.
 
 == WebGL animated slides
-
-== 
