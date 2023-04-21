@@ -5,7 +5,7 @@ This is a list of major new features for the future.
 
 == server side component
 
-The server-side component should include
+The server-side component will be implemented with Typescript, Node, and Express and should include
 
 === Saving SaveData on the server-side
 
@@ -32,8 +32,8 @@ Users can download and add courses, which is currently only possible via app upd
 
 === Course catalog
 
-An instructor assigns quizzes and homework to a class.
+A gallery of available courses.
 
 == WebGL animated slides
 
-== Replacing GSAP drag-and-drop with plain HTML, CSS, and Javascript
+== 
