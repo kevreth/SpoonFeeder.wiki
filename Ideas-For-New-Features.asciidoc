@@ -49,3 +49,22 @@ A command-line program to check for errors in course.yml files such as:
 . only two top-level elements: name and units
 . course -> unit -> lessons -> modules -> inst and exercises; lessons cannot contain units, module cannot contain courses, etc.
 . no invalid fields
+
+== Computed questions
+
+Example:
+
+From accounting, income = revenue - expenses. Instead of numbers hard-coded into course.yml, such as "If revenue is $10,000 and expenses is $9,000, what is the profit?" ($1,000), the question can provide the formula (in Typescript) and parameters for the input, such as
+
+revenue: multiple of $1000, between $5,000 and $50,000
+expenses: multiple of $1000, between $5,000 and $50,000, between 5% and 10% less than revenue
+
+This could get complex fast and may necessitate a computer algebra system for math beyond arithmetic.
+
+== Chart questions
+
+Bar charts, pie charts, etc. using Vega-Lite (https://vega.github.io/vega-lite/)
+
+== Math diagram questions
+
+Uses Asymptote (https://asymptote.sourceforge.io/)
