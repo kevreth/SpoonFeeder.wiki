@@ -63,8 +63,8 @@ This could get complex fast and may necessitate a computer algebra system for ma
 
 == Chart questions
 
-Bar charts, pie charts, etc. using Vega-Lite (https://vega.github.io/vega-lite/)
+Bar charts, pie charts, etc. using Vega-Lite (https://vega.github.io/vega-lite/) and vega-embed (https://github.com/vega/vega-embed)
 
 == Math diagram questions
 
-Uses Asymptote (https://asymptote.sourceforge.io/)
+Uses Asymptote (https://asymptote.sourceforge.io/). It appears there is no browser implementation so compile to svg.
