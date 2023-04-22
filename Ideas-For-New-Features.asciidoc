@@ -128,3 +128,7 @@ Bar charts, pie charts, etc. using Vega-Lite (https://vega.github.io/vega-lite/)
 == Math diagram questions
 
 Uses Asymptote (https://asymptote.sourceforge.io/). It appears there is no browser implementation so compile to svg.
+
+== Word search exercises
+
+Create a new exercise type implementing a word search. The search table should be square, the terms should appear above and get automatically crossed out as the user selects letters from the search table, selected letters should change background color as they are selected, and found words should have a line through them.
