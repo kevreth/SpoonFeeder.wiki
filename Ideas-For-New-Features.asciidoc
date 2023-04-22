@@ -94,6 +94,10 @@ Users can download and add courses, which is currently only possible via app upd
 
 A gallery of available courses.
 
+=== Testing using supertest
+
+https://github.com/ladjs/supertest[supertest]
+
 == WebGL animated slides
 
 == Course file validator
