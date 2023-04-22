@@ -132,3 +132,21 @@ Uses Asymptote (https://asymptote.sourceforge.io/). It appears there is no brows
 == Word search exercises
 
 Create a new exercise type implementing a word search. The search table should be square, the terms should appear above and get automatically crossed out as the user selects letters from the search table, selected letters should change background color as they are selected, and found words should have a line through them.
+
+== Replace downdoc and marked with asciidoctor.js
+
+asciidoctor.js was previously incompatible "use strict" and therefore incompatible with Vue and Typescript. This has been corrected in asciidoctor-js-3.0.0-rc2. When 3.0.0 or later is released, replace downdoc and marked with asciidoctor-js.
+
+In adoc2html.ts:
+
+    import asciidoctor from 'asciidoctor';
+
+...
+
+    const adoc = asciidoctor();
+
+...
+
+    let txt = adoc.convert(txt) as string;
+
+Then, `npm remove downdoc marked`.
