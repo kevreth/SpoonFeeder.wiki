@@ -30,7 +30,23 @@ Reviews are accessed via "R" on the main content overlay:
          module4    3    4   10
      + lesson2     24   26   73
 
-== 
+== settings
+
+The project should read two YAML settings files:
+
+user.yml: requires corresponding widgets in a settings option available in the hamburger menu. This will contain
+
+    user overrides for review settings
+    color themes
+    color overrides
+    volume control
+
+system.yml: contains program settings. This will be hand edited by developers. This will contain
+
+    default user settings for reviews
+    default color theme (like white text on black background)
+    string constants
+
 
 == server side component
 
