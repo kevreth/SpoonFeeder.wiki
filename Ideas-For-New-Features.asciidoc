@@ -3,6 +3,35 @@
 
 This is a list of major new features for the future.
 
+== reviews
+
+The completion of every lesson, unit, and course should administer a randomized, automatically generated review . There is no module review since that would repeat the questions presented just immediately before. A review consists of randomly picked exercises. Reviews are in two parts:
+
+A CURRENT review, covering material in the division just covered. This applies to lessons, units and courses. Can only be generated upon completion.
+A HISTORICAL review, covering material from previous divisions. Can be generated at any time.
+
+Once the review questions are selected, they are placed in random order, without regard to the type of section they came from in the course review description (lesson, unit, or course).
+
+Review questions only come from exercise, not from instructionals.
+
+Add the review results to localstorage using the key "reviews" Each review will be one array element.
+
+Format to be filled in later.
+
+Reviews are accessed via "R" on the main content overlay:
+
+                  COR  COM  TOT SCO CPL      (i)         
+ - course        1234 1435 9467 86% 15% S D R E
+   - unit1        189  239  679 79% 35% S D R E
+     - lesson1     16   20   56 ... ...  .......
+         module1    5    5   15
+         module2    4    5   12
+         module3    4    6   13
+         module4    3    4   10
+     + lesson2     24   26   73
+
+== 
+
 == server side component
 
 The server-side component will be implemented with Typescript, Node, and Express and should include
