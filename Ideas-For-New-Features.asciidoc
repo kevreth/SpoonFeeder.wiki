@@ -154,3 +154,7 @@ In adoc2html.ts:
     let txt = adoc.convert(txt) as string;
 
 Then, `npm remove downdoc marked`.
+
+== Introduce Gulp
+
+Although we use vite and npm scripts, there's too many steps to build, test, commit, and push. Implement all the steps in ./build.sh as a gulpfile and add git commit and git push tasks. If looking back to the beginning of the repository history there's a much more complicated gulp file to use as an example.
