@@ -61,7 +61,11 @@ The main content overlay should support exporting results.
          module4    3    4   10
      + lesson2     24   26   73
 
-Clicking on an "E" will export the results for that division to a yml or json file.
+Clicking on an "E" will export the results for that division:
+
+Any division (course, unit, lesson, or module) can be exported to JSON, YAML, PDF, HTML, or Asciidoctor. There should be options to include the info slides, CCQs, exercises, answers, and responses (at least one must be selected).
+
+Saving the responses to JSON is the equivalent of a save file and can backup a user's work.
 
 == server side component
 
