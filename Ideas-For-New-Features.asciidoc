@@ -108,10 +108,10 @@ https://github.com/ladjs/supertest[supertest]
 
 A command-line program to check for errors in course.yml files such as:
 
-. Repeated txt fields
+. Repeated txt field content (txt is the key)
 . All required fields for each slide type are included
+. No fields not used for given file types are included, such as sort cannot contain options.
 . For multi-answer questions (gap, ), the number of answers equals the number of options
-. bool txt is either "yes" or "no"
 . mc and ma questions have at least two options
 . svg and html links point to non-empty files that exist and contain valid svg or html respectively
 . only two top-level elements: name and units
@@ -127,7 +127,10 @@ From accounting, income = revenue - expenses. Instead of numbers hard-coded into
 revenue: multiple of $1000, between $5,000 and $50,000
 expenses: multiple of $1000, between $5,000 and $50,000, between 5% and 10% less than revenue
 
-This could get complex fast and may necessitate a computer algebra system for math beyond arithmetic.
+This could get complex fast and may necessitate a computer algebra system for math beyond arithmetic. Known CAS systems for Javascript that execute entirely in-browser:
+
+* Math.js (https://mathjs.org/)
+* Algebrite (http://algebrite.org/) 
 
 == Chart questions
 
