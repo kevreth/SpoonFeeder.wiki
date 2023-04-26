@@ -165,3 +165,11 @@ Then, `npm remove downdoc marked`.
 == Introduce Gulp
 
 Although we use vite and npm scripts, there's too many steps to build, test, commit, and push. Implement all the steps in ./build.sh as a gulpfile and add git commit and git push tasks. If looking back to the beginning of the repository history there's a much more complicated gulp file to use as an example.
+
+== Make units, lessons, and modules skippable
+
+Currently learners can only proceed linearly from the first slide to the last slide of the entire course. Learners should be able to skip material they don't want or need to learn.
+
+== Pretests/Posttests
+
+A *pretest* should be optional at the beginning of each division so students can be given recommendations on where to start in the course. A *posttest* could be considered, but it may not be necessary since the students know exactly how well they did alread.
