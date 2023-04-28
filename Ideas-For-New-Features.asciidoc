@@ -173,3 +173,11 @@ Currently learners can only proceed linearly from the first slide to the last sl
 == Pretests/Posttests
 
 A *pretest* should be optional at the beginning of each division so students can be given recommendations on where to start in the course. A *posttest* could be considered, but it may not be necessary since the students know exactly how well they did alread.
+
+== Make courses independent of the source code and importable
+
+Course files should be in separate repositories and should be importable to the user's installation.
+
+== Course file Visual Studio Code plugin
+
+A plugin for Visual Studio Code should be available to edit, highlight, and display course files. It should recognize and highlight Asciidoctor and Latex code inside the course.yml. It should be able to display a render of the slides as a single Web page with the slides arranged vertically. It should also point out errors in YAML, Asciidoctor, and Latex.
